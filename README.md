@@ -44,3 +44,7 @@ Product images are read from `uploads/products/`; add your own images there.
 
 - The folder layout follows the paths the PHP files themselves require (`config/`, `includes/`, `assets/`, `user/`), so no code changes are needed.
 - `user/profile.php` is linked from the account menu but was not part of the submitted project.
+
+## Screenshots
+
+No screenshots are included in this repository yet.
